@@ -1,1 +1,2 @@
-Welcome to the Advanced-Reinforcement-Learning-and-Diffusion-for-Microgrid-Scheduling wiki!
+# TODO
+Wiki outlining project structure for EEGS project.
