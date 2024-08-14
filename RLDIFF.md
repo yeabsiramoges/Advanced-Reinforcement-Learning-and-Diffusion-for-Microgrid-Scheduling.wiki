@@ -4,8 +4,8 @@ Research Statement: [[coding/microgrids/wiki/Research Proposal|Research Proposal
 ## Project Timeline
 1. Design
     - [ ] Setup: [[coding/microgrids/wiki/Project Environment|Project Environment]]
-    - [ ] Product
-    - [ ] Systems
+    - [ ] Product: [[coding/microgrids/wiki/Product Design|Product Design]]
+    - [ ] Systems: [[coding/microgrids/wiki/System Design]]
     
 2. Data
     - [ ] Preparation
